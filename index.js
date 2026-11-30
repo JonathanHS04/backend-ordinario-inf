@@ -20,6 +20,12 @@ app.get('/api/saludo/:nombre', (req, res) => {
   });
 });
 
+app.get('/api/video', (req, res) => {
+  res.json({
+    mensaje: "Actualización implementada correctamente"
+  })
+})
+
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor escuchando en el puerto ${PORT}`);
 });
