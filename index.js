@@ -22,7 +22,7 @@ app.get('/api/saludo/:nombre', (req, res) => {
 
 app.get('/api/video', (req, res) => {
   res.json({
-    mensaje: "Actualización implementada y funcionando"
+    mensaje: "Actualización implementada"
   })
 })
 
